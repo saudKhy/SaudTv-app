@@ -1,9 +1,9 @@
 {
- "version": "2.4.7",
- "code": 20407,
+ "version": "2.4.8",
+ "code": 20408,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• شكل جديد للتطبيق: أيقونة جديدة وشاشة بداية جديدة فيها التلفزيون الزجاجي و«Saud» بالذهبي\n• الشعار داخل التطبيق صار فيه التلفزيون جنب «Saud»\n• رقم الإصدار في الإعدادات صار يطلع صحيح",
-  "en": "• A new look for the app: a new icon and a new opening screen with the glass TV and «Saud» in gold\n• The logo inside the app now has the TV next to «Saud»\n• The version number in Settings now shows correctly"
+  "ar": "• الدخولية تبدأ على طول لما تفتح التطبيق، بدون الشاشة الزرقا والوقفة اللي قبلها",
+  "en": "• The opening starts right away when you open the app, with no blue screen or pause before it"
  }
 }
