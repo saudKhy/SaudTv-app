@@ -1,9 +1,9 @@
 {
- "version": "2.4.5",
- "code": 20405,
+ "version": "2.4.6",
+ "code": 20406,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• وصف الأفلام والمسلسلات والحلقات يطلع بالعربي حتى لو قوقل وقّف الترجمة: صار فيه خدمتين ترجمة احتياط\n• الآيفون والآيباد: الوصف بالعربي في «الرائج» وصفحة العمل والتحميلات",
-  "en": "• Descriptions of films, series and episodes are translated even when Google’s translation is busy: two backup services\n• iPhone and iPad: descriptions translated in Trending, the details page and Downloads"
+  "ar": "• واجهة جديدة مثل Apple TV: صورة كبيرة بعرض الشاشة تتقلّب بين الأعمال، قوائم زجاجية، وصفحة عمل جديدة فيها المواسم والحلقات وطاقم العمل والمعلومات\n• تقدر ترجع للواجهة القديمة بأي وقت: الإعدادات ← اللغة والشكل ← شكل الواجهة\n• الجوال بنفس شكل Apple TV: شريط زجاجي تحت، صورة كبيرة تتقلّب، والبحث فيه تصنيفات بالصور\n• الصورة الكبيرة بالرئيسية تعرض «من أجلك» على حسب ذوقك — وتقدر تغيّرها من الإعدادات (الأحدث، الأعلى تقييمًا، قائمتي)\n• صفحة الفيلم والمسلسل تبيّن الجودة: 4K و Dolby Vision و HDR و Dolby Atmos و 5.1\n• «متابعة المشاهدة» بصور وشعارات أوضح من TMDB\n• صفحة «المنصات» بشعاراتها، و«التصنيفات» من السيرفر (أفلام أو مسلسلات)، وتقدر تخصص القائمة الجانبية\n• البحث بالصوت يسمع بلغة الكيبورد: عربي أو إنجليزي\n• معاينة الفيلم تملا الشاشة، والتطبيق أخف وأسرع",
+  "en": "• A new look like Apple TV: a full-width picture that moves between titles, glass menus, and a new title page with seasons, episodes, cast and information\n• You can go back to the old look any time: Settings → Language & look → Look\n• The phone gets the Apple TV look too: a glass bar at the bottom, a big swiping picture, and search with picture genres\n• The big picture on Home shows «For You» from your taste — change it in Settings (Newest, Top rated, My List)\n• Title pages show the quality: 4K, Dolby Vision, HDR, Dolby Atmos and 5.1\n• «Continue Watching» uses clearer pictures and logos from TMDB\n• A «Platforms» page with their logos, «Genres» from the server (films or series), and a customizable side menu\n• Voice search listens in the keyboard's language: Arabic or English\n• A title's preview fills the screen, and the app is lighter and faster"
  }
 }
