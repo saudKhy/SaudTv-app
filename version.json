@@ -1,9 +1,9 @@
 {
- "version": "2.4.9",
- "code": 20409,
+ "version": "2.5.0",
+ "code": 20500,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• شكل جديد كامل بالكحلي والذهبي: أيقونة جديدة، ودخولية جديدة «SAUD»، وصورة التطبيق بقائمة التلفزيون\n• الشعار الجديد داخل التطبيق: على الأفلام والمسلسلات، والصورة الكبيرة، وصفحة العمل، والمشغّل\n• خلفية التطبيق والقوائم صارت كحلية زجاجية\n• صفحة تسجيل الدخول بالشكل الزجاجي الجديد، وتحتها «نسخة خاصة» واسم المطوّر",
-  "en": "• A whole new navy-and-gold look: a new icon, a new «SAUD» opening and a new picture in the TV’s app list\n• The new logo inside the app: on films and series, the big picture, the title page and the player\n• The app’s background and menus are now navy glass\n• The sign-in page in the new glass look, with «Special edition» and the developer’s name under it"
+  "ar": "• اختر أي أحد من طاقم العمل في صفحة الفيلم أو المسلسل، وتطلع لك كل أعماله اللي عندك",
+  "en": "• Choose anyone in the cast on a film or series page to see all of their work you have"
  }
 }
