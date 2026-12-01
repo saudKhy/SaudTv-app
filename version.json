@@ -1,9 +1,9 @@
 {
- "version": "2.5.0",
- "code": 20500,
+ "version": "2.5.1",
+ "code": 20501,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• اختر أي أحد من طاقم العمل في صفحة الفيلم أو المسلسل، وتطلع لك كل أعماله اللي عندك",
-  "en": "• Choose anyone in the cast on a film or series page to see all of their work you have"
+  "ar": "• شكل جديد باللون الأزرق: أيقونة جديدة «S»، ودخولية جديدة، وصورة التطبيق بقائمة التلفزيون «PREMIUM TV»\n• الشعار الجديد داخل التطبيق وفي دائرة التحميل، والألوان صارت زرقا بدل الذهبي\n• صفحة تسجيل الدخول بالأزرق الجديد",
+  "en": "• A new blue look: a new «S» icon, a new opening and a «PREMIUM TV» picture in the TV’s app list\n• The new logo inside the app and in the loading circle; the app’s colour is now blue instead of gold\n• The sign-in page in the new blue"
  }
 }
