@@ -1,9 +1,9 @@
 {
- "version": "2.5.1",
- "code": 20501,
+ "version": "2.5.2",
+ "code": 20502,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• شكل جديد باللون الأزرق: أيقونة جديدة «S»، ودخولية جديدة، وصورة التطبيق بقائمة التلفزيون «PREMIUM TV»\n• الشعار الجديد داخل التطبيق وفي دائرة التحميل، والألوان صارت زرقا بدل الذهبي\n• صفحة تسجيل الدخول بالأزرق الجديد",
-  "en": "• A new blue look: a new «S» icon, a new opening and a «PREMIUM TV» picture in the TV’s app list\n• The new logo inside the app and in the loading circle; the app’s colour is now blue instead of gold\n• The sign-in page in the new blue"
+  "ar": "• القناة اللي توقف عليها في «مباشر» تطلع كاملة مع اسمها\n• شعارات القنوات أوضح، والشعارات الغامقة مثل ثمانية صارت تبان\n• القنوات اللي ما لها شعار صار لها شعار، مثل ثمانية ٤ إلى ٧",
+  "en": "• The channel you’re on in «Live» now shows whole, with its name\n• Channel logos are clearer — dark ones like Thmanyah now show\n• Channels without a logo now have one, like Thmanyah 4 to 7"
  }
 }
