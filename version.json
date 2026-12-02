@@ -1,9 +1,9 @@
 {
- "version": "2.5.3",
- "code": 20503,
+ "version": "2.5.4",
+ "code": 20504,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• ترجمات من النت من أربع منصات: OpenSubtitles وSubDL وSubSource وOpenSubtitles+، العربي أول، ومكتوب جنب كل ترجمة منصتها\n• يبين لك الساعة كم تخلص الفيلم أو الحلقة: في صفحة العمل وفي المشغّل",
-  "en": "• Online subtitles from four sites: OpenSubtitles, SubDL, SubSource and OpenSubtitles+ — Arabic first, each with its site’s name\n• Shows what time the film or episode ends: on the title page and in the player"
+  "ar": "صفحة الرياضة رجعت تشتغل، والجوال: قوائم زجاجية، دخولية جديدة، ضغطة طويلة مثل التلفزيون، وإصلاح اللمس",
+  "en": "Sports works again; phone: glass menus, a new intro, hold for the title menu, touch fixes"
  }
 }
