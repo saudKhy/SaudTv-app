@@ -1,9 +1,9 @@
 {
- "version": "2.5.2",
- "code": 20502,
+ "version": "2.5.3",
+ "code": 20503,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• القناة اللي توقف عليها في «مباشر» تطلع كاملة مع اسمها\n• شعارات القنوات أوضح، والشعارات الغامقة مثل ثمانية صارت تبان\n• القنوات اللي ما لها شعار صار لها شعار، مثل ثمانية ٤ إلى ٧",
-  "en": "• The channel you’re on in «Live» now shows whole, with its name\n• Channel logos are clearer — dark ones like Thmanyah now show\n• Channels without a logo now have one, like Thmanyah 4 to 7"
+  "ar": "• ترجمات من النت من أربع منصات: OpenSubtitles وSubDL وSubSource وOpenSubtitles+، العربي أول، ومكتوب جنب كل ترجمة منصتها\n• يبين لك الساعة كم تخلص الفيلم أو الحلقة: في صفحة العمل وفي المشغّل",
+  "en": "• Online subtitles from four sites: OpenSubtitles, SubDL, SubSource and OpenSubtitles+ — Arabic first, each with its site’s name\n• Shows what time the film or episode ends: on the title page and in the player"
  }
 }
