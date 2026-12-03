@@ -1,9 +1,9 @@
 {
- "version": "2.5.4",
- "code": 20504,
+ "version": "2.5.5",
+ "code": 20505,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "صفحة الرياضة رجعت تشتغل، والجوال: قوائم زجاجية، دخولية جديدة، ضغطة طويلة مثل التلفزيون، وإصلاح اللمس",
-  "en": "Sports works again; phone: glass menus, a new intro, hold for the title menu, touch fixes"
+  "ar": "• زر «التعليق» في القنوات المباشرة: يغيّر التعليق في نفس القناة إذا كانت فيها أكثر من تعليق (MULTI AUDIO)\n• تسجيل الدخول بالباركود في شاشات أندرويد: صوّر الباركود بجوالك واكتب بيانات اشتراكك\n• الآيفون: إصلاح العرض على التلفزيون — «إيقاف العرض» يشتغل دايم",
+  "en": "• «Commentary» button on live channels: switch the commentary on the same channel (MULTI AUDIO feeds)\n• Android TVs: sign in with a QR code from your phone\n• iPhone: casting fixes — «Stop casting» always works"
  }
 }
