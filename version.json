@@ -1,9 +1,9 @@
 {
- "version": "2.5.7",
- "code": 20507,
+ "version": "2.5.8",
+ "code": 20508,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "رمز «سجّل من جوالك» صار ظاهر في صفحتي تسجيل الدخول، و«التعليق» يغيّر الصوت فعلاً على الآيفون",
-  "en": "The sign-in-from-phone QR code shows on both sign-in pages, and «Commentary» now switches the sound on iPhone"
+  "ar": "نوع اشتراك جديد، وزر «تبديل الاشتراك» يخلي سيرفرات البث والاشتراك الجديد والإضافات مسجّلة سوا، وعلى الآيفون: الاشتراك الجديد وصفحة المنصات، ومنصات جديدة",
+  "en": "A new subscription type; «Switch account» keeps streaming servers, the new subscription and add-ons signed in together; on iPhone: the new subscription and a Platforms page; new platforms"
  }
 }
