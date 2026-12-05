@@ -1,9 +1,9 @@
 {
- "version": "2.5.8",
- "code": 20508,
+ "version": "2.5.9",
+ "code": 20509,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "نوع اشتراك جديد، وزر «تبديل الاشتراك» يخلي سيرفرات البث والاشتراك الجديد والإضافات مسجّلة سوا، وعلى الآيفون: الاشتراك الجديد وصفحة المنصات، ومنصات جديدة",
-  "en": "A new subscription type; «Switch account» keeps streaming servers, the new subscription and add-ons signed in together; on iPhone: the new subscription and a Platforms page; new platforms"
+  "ar": "• «تبديل الاشتراك» صار في نافذة «تبديل ملف التعريف» تحت الملفات\n• «الاشتراكات» صارت أول قسم في الإعدادات\n• نوع الاشتراك الجديد: صفحتا «أفلام أنمي» و«مسلسلات أنمي»، وتحميل أخف يعيد المحاولة تلقائيًا لما يكون السيرفر مشغول\n• زر الرجوع: مرة يفتح القائمة، والثانية يسألك تبي تطلع من التطبيق\n• «تخصيص القائمة»: رتّب صفحات القائمة على كيفك (◀ ▶ ثم ▲▼)، ولكل ملف ترتيبه\n• المنصات: أعمال مارفل وأعمال دي سي\n• صفحة الملفات تتسع لكل الملفات وزر تسجيل الخروج",
+  "en": "• «Switch account» is now in the «Switch profile» card, under the profiles\n• «Subscriptions» is now the first section in Settings\n• The new subscription type: «Anime films» and «Anime series» pages, and lighter loading that retries on its own when the server is busy\n• Back: once opens the menu, twice asks whether to leave the app\n• «Customize menu»: put the menu's pages in your own order (◀ ▶ then ▲▼), each profile its own\n• Platforms: Marvel and DC works\n• The profiles page fits every profile and the Sign out button"
  }
 }
