@@ -1,9 +1,9 @@
 {
- "version": "2.5.6",
- "code": 20506,
+ "version": "2.5.7",
+ "code": 20507,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "شاشة بداية جديدة، إضافات ومزوّدات بفحص الروابط وتبديل المصدر، صفحات مرتّبة مثل سيرفرك، «متوفر على»، ترجمات OurSubtitles، وتشغيل أسلس",
-  "en": "New start screen, add-ons & providers with link checks and source switching, pages laid out like your server, «Streaming on», OurSubtitles subtitles, smoother playback"
+  "ar": "رمز «سجّل من جوالك» صار ظاهر في صفحتي تسجيل الدخول، و«التعليق» يغيّر الصوت فعلاً على الآيفون",
+  "en": "The sign-in-from-phone QR code shows on both sign-in pages, and «Commentary» now switches the sound on iPhone"
  }
 }
