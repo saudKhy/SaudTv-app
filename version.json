@@ -1,9 +1,9 @@
 {
- "version": "2.6.1",
- "code": 20601,
+ "version": "2.6.2",
+ "code": 20602,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "• هوية جديدة: شعار جديد يتلوّن بلون التطبيق، مع أيقونة وبنر جديدة\n• دخولية جديدة على خلفية سادة بلون التطبيق، أنعم على الشاشة\n• اللون الفحمي صار اللون الأساسي للتطبيق\n• التطبيق صار يفتح أسرع، والتنقل بين الصفوف أنعم على التلفزيون\n• حجم التطبيق صار النص تقريبًا\n• الأنمي: اشتراك الأنمي يضيف الأنمي بس، ومعه خانة بحث خاصة فيه\n• لمن تتأخر الصفحة أو ينقطع الاتصال: تطلع رسالة واضحة وزر «إعادة المحاولة»\n• دايرة تحميل جديدة بالشعار\n• الجوالات: الصفحة الرئيسية تطلع كاملة بعد الدخولية، وترتيب الصفوف صار بالسحب",
-  "en": "• A new identity: a new logo in the app colour, with a new icon and TV banner\n• A new intro on a plain background in the app colour, smoother on screen\n• Charcoal is now the default app colour\n• The app opens faster, and moving through rows on the TV is smoother\n• The app is about half the size\n• Anime: the anime subscription adds anime only, with its own search box\n• When a page is slow or the connection drops: a clear message and a «Try again» button\n• A new loading circle with the logo\n• Phones: the home page appears complete after the intro, and rows are reordered by dragging"
+  "ar": "تحسينات على التطبيق",
+  "en": "App improvements"
  }
 }
