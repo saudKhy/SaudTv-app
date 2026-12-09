@@ -1,6 +1,6 @@
 # SaudTv
 
-تطبيق SaudTv لتلفزيونات أندرويد والآيفون — آخر نسخة: **2.5.9**
+تطبيق SaudTv للتلفزيونات وجوالات أندرويد والآيفون — آخر نسخة: **2.6.1**
 
 ## 📺 التلفزيون (أندرويد TV / Google TV)
 
@@ -8,6 +8,13 @@
 https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk
 
 **كود Downloader:** `3562155`
+
+## 📱 جوالات أندرويد
+
+**رابط التحميل (دايم آخر نسخة):**
+https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv-Android-Phone.apk
+
+افتح الرابط من الجوال ونزّل الملف وركّبه (إذا طلب، اسمح بتثبيت التطبيقات من المتصفح).
 
 ## 📱 الآيفون
 
