@@ -1,9 +1,9 @@
 {
- "version": "2.6.3",
- "code": 20603,
+ "version": "2.6.7",
+ "code": 20607,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "قوائم الجوال بالعرض على الشاشة كاملة، ورجوع تلقائي إذا انقطع البث، ونسبة التنزيل في المشغّل",
-  "en": "Full-screen phone menus when sideways, automatic resume when the stream drops, and download progress in the player"
+  "ar": "مشغّل جديد للجوال بقوائم منسدلة زجاجية، والحلقات داخل المشغّل، ويلف مع الجوال بدون ما يوقف، وشاشة بداية أنظف وأسرع",
+  "en": "A new phone player with glass drop-down menus, episodes inside the player, turning with the phone without stopping, and a cleaner, faster start screen"
  }
 }
