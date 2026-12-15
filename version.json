@@ -1,9 +1,9 @@
 {
- "version": "2.7.1",
- "code": 20701,
+ "version": "2.7.2",
+ "code": 20702,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "ما الجديد: الآيباد والتابلت يتأقلمون مع الشاشة، حلقات المسلسلات والتنزيل على الآيفون والآيباد، وكل نسخ القناة في «الجودة»",
-  "en": "What's new: iPad and tablets fit the screen, series episodes and downloads on iPhone/iPad, and every channel copy in «Quality»"
+  "ar": "الجوال: الصورة تنضبط على الشاشة من نفسها مثل التلفزيون — خيار «تلقائي» جديد في «أبعاد الشاشة»",
+  "en": "Phones: the picture fits the screen by itself, as on the TV — a new «Auto» choice in «Aspect»"
  }
 }
