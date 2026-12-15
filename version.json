@@ -1,9 +1,9 @@
 {
- "version": "2.6.7",
- "code": 20607,
+ "version": "2.7.0",
+ "code": 20700,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "مشغّل جديد للجوال بقوائم منسدلة زجاجية، والحلقات داخل المشغّل، ويلف مع الجوال بدون ما يوقف، وشاشة بداية أنظف وأسرع",
-  "en": "A new phone player with glass drop-down menus, episodes inside the player, turning with the phone without stopping, and a cleaner, faster start screen"
+  "ar": "ميدنايت الذهبي: هوية جديدة (شعار وأيقونة ومقدمة)، تنقّل أنعم على التلفزيون، قنوات مباشرة أسرع، وترجمة عربية أدق",
+  "en": "Midnight Gold: a new look (logo, icon, intro), smoother TV navigation, faster live channels, better Arabic subtitles"
  }
 }
