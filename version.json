@@ -1,9 +1,9 @@
 {
- "version": "2.7.2",
- "code": 20702,
+ "version": "2.7.3",
+ "code": 20703,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "الجوال: الصورة تنضبط على الشاشة من نفسها مثل التلفزيون — خيار «تلقائي» جديد في «أبعاد الشاشة»",
-  "en": "Phones: the picture fits the screen by itself, as on the TV — a new «Auto» choice in «Aspect»"
+  "ar": "التلفزيون: زر «مشاهدة الشارة» صار داخل بطاقة «الحلقة التالية» كامل · الجوال والتابلت: توقف التنزيل مؤقتًا وتكمّله من مكانه، وتنزّل موسم كامل حلقة ورا حلقة · التنزيل بالـ Wi-Fi فقط، وتشوف المساحة المستخدمة والمتاحة، و«التنزيل الذكي» اختياري · «اختبار الاتصال» في الإعدادات: سرعة الإنترنت وزمن استجابة سيرفرات اشتراكك · الرئيسية وصفحات المسلسلات تفتح أسرع · اسم محرك التشغيل الصحيح في الإعدادات",
+  "en": "TV: «Watch credits» now sits fully inside the «Next episode» card · Phones and tablets: pause a download and resume it where it stopped, and download a whole season one episode after another · Download on Wi-Fi only, see the space used and free, and optional «Smart Downloads» · «Connection test» in Settings: internet speed and your subscription servers’ response time · Home and series pages open faster · The right player engine name in Settings"
  }
 }
