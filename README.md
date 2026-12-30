@@ -16,7 +16,7 @@ https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv-Android-Ph
 
 افتح الرابط من الجوال ونزّل الملف وركّبه (إذا طلب، اسمح بتثبيت التطبيقات من المتصفح).
 
-## 📱 الآيفون (2.7.4)
+## 📱 الآيفون والآيباد
 
 **رابط التحميل (دايم آخر نسخة):**
 https://raw.githubusercontent.com/saudKhy/SaudTv-app/main/SaudTv.ipa
