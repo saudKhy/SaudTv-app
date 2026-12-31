@@ -1,9 +1,9 @@
 {
- "version": "2.8.0",
- "code": 20800,
+ "version": "2.8.1",
+ "code": 20801,
  "apk": "https://github.com/saudKhy/SaudTv-app/releases/latest/download/SaudTv.apk",
  "notes": {
-  "ar": "شكل جديد بالكامل بسبعة ثيمات، وتقدر تختار لون التحديد ولون الشعار وأيقونة التطبيق · بحث ذكي: اكتب الاسم الإنجليزي بالعربي مثل «هاري بوتر»، ويفهم الأخطاء الإملائية، مع اقتراحات وأنت تكتب وفلاتر للنتائج · كيبورد جديد للتلفزيون: حروف أكبر وأوضح، عربي وإنجليزي وأرقام، والتنقل بينها أسهل بالريموت · البحث يشمل الأفلام والمسلسلات والأنمي والقنوات، وسجل بحث مستقل لكل ملف شخصي · البث المباشر: خيار الرجوع في البث (تشغّله من الإعدادات)، ودليل برامج أوضح، وترتيب القنوات في مجموعات تخصصها على كيفك · المشغل: أزرار أوضح، وتبديل الصوت والمعلق أسهل، وثبات أكثر عند ضعف الاتصال · رتّب القائمة وصفوف الرئيسية بنفسك: قدّم وأخّر وأخفِ اللي ما تحتاجه · «من أجلك»: ترشيحات أقرب لذوقك مع سبب كل ترشيح · صفحة الرياضة والمباريات صارت أوضح وأسرع · إعدادات جديدة مرتبة وسهلة، وفيها بحث · تحسينات في سرعة التنقل واستهلاك الذاكرة، وإصلاحات عامة للاستقرار",
-  "en": "A whole new look with seven themes, plus your own selection colour, logo colour and app icon · Smart search: type an English title in Arabic letters, typos are understood, with suggestions as you type and filters for the results · A new TV keyboard: larger, clearer letters in Arabic, English and numbers, easier to use with the remote · Search covers movies, series, anime and channels, with a separate history for each profile · Live TV: an option to go back in the broadcast (turn it on in Settings), a clearer programme guide, and channel groups you can arrange your way · Player: clearer controls, easier switching of audio and commentary, and steadier playback on weak connections · Arrange the menu and the Home rows yourself: move them, or hide what you don’t need · «For you»: picks closer to your taste, each with its reason · A clearer, faster sports and matches page · New settings, tidy and simple, with their own search · Smoother navigation, better memory use, and general stability fixes"
+  "ar": "دخولية جديدة تتجمع فيها شعارات المنصات والقنوات حول شعار SaudTv وتتغيّر كل مرة، وتصميم جديد للجوال: الرئيسية والبث المباشر والمشغل، وتحسينات لصفحة التلفزيون الرئيسية",
+  "en": "A new launch intro where the services’ and channels’ marks gather round the SaudTv logo, different each time; a new phone design for home, live TV and the player; and a smoother TV home page"
  }
 }
